@@ -192,4 +192,4 @@ python src/train_models.py
 ## Integrantes
 
 - Grupo 9
-- Integrantes: colocar aquí los nombres de los participantes.
+- Integrantes: WILLIAM ANTONIO ANDRADE CASANOVA, HENRY EDUARDO MEDINA CASTILLO, ANTHONY WILLIAM MADEZCO POSADA
